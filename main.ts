@@ -1,5 +1,5 @@
 // One Line: The Funniest Excuse for Calling in Sick — explicit premise, at most 160 characters.
-// Champion of a 16-candidate tournament (see REQ.md / CANDIDATES.md).
+// Champion of a full 16-candidate tournament (see REQ.md / CANDIDATES.md).
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 
 const line =
