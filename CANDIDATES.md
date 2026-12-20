@@ -1,18 +1,27 @@
-# Candidate lengths (script-measured, cap 160)
+# CANDIDATES — 16-candidate pool, script-measured
 
-- C01: 95 chars OK — I coughed once, searched my symptoms, and now I have to attend my own funeral planning meeting.
-- C02: 94 chars OK — My voice is gone, so I am sending this excuse by interpretive dance and a note from my kettle.
-- C03: 94 chars OK — I woke up sounding like a haunted accordion, and HR has asked me to keep the haunting at home.
-- C04: 93 chars OK — I cannot come in: my sinuses have unionized and are demanding weekends, tissues, and respect.
-- C05: 81 chars OK — I sneezed so hard my calendar moved our meeting to next week out of self-defense.
-- C06: 82 chars OK — I am sick enough that my thermometer asked for a second opinion and a small raise.
-- C07: 105 chars OK — My stomach has filed a formal complaint against last night's gas-station sushi and named me as a witness.
-- C08: 88 chars OK — I tried to get dressed and my body submitted a resignation letter with immediate effect.
-- C09: 96 chars OK — I have a fever, a cough, and a doctor's note that just says "absolutely not" in three languages.
-- C10: 94 chars OK — I cannot talk, type, or be perceived today; my immune system is running a closed-door meeting.
-- C11: 77 chars OK — I woke up with a voice like a fax machine negotiating with a gravel driveway.
-- C12: 92 chars OK — My allergies have mistaken my face for a public park and invited every pollen in the county.
-- C13: 94 chars OK — I am quarantining with soup, tissues, and a blanket that has seen things it will never repeat.
-- C14: 92 chars OK — I coughed in the group chat and three coworkers have already filed for emotional sick leave.
-- C15: 98 chars OK — My head feels like a browser with 47 tabs open and every one of them is playing a different alarm.
-- C16: 102 chars OK — I cannot come in because my body has updated overnight and the new version is incompatible with pants.
+Lengths measured with `python3` (`len()` on each exact string), not hand-counted.
+Gate: single line, 1–160 characters. All 16 pass the gate; the tournament in
+REQ.md picks the champion.
+
+| ID | Characters | Line |
+| --- | ---: | --- |
+| C01 | 112 | I can't come in: I coughed once, searched my symptoms, and now I have to attend my own funeral planning meeting. |
+| C02 | 89 | I can't come in: my immune system filed for divorce and took the good antibodies with it. |
+| C03 | 89 | Calling in sick: I sneezed so hard my soul left my body and is refusing to clock back in. |
+| C04 | 88 | I can't come in: WebMD says my headache is either dehydration or a rare Victorian curse. |
+| C05 | 89 | Sick today: my stomach is staging a protest and negotiations have completely broken down. |
+| C06 | 79 | I can't come in: I have a fever, chills, and my blanket has legally adopted me. |
+| C07 | 89 | Calling in sick: every joint I own is making noises normally reserved for haunted houses. |
+| C08 | 90 | I can't come in: I Googled one rash and now three specialists and a priest are on standby. |
+| C09 | 82 | Sick today: I tried to stand up and my body submitted a formal resignation letter. |
+| C10 | 87 | I can't come in: my nose is running a marathon and the rest of me is the water station. |
+| C11 | 83 | Calling in sick: I coughed, my cat looked concerned, and she never respects anyone. |
+| C12 | 92 | I can't come in: I am 90 percent tissues, 10 percent regret, and 0 percent employable today. |
+| C13 | 85 | Sick today: my throat sounds like a gravel road and feels like the construction crew. |
+| C14 | 94 | I can't come in: one sneeze rearranged my spine and my chiropractor sent thoughts and prayers. |
+| C15 | 87 | Calling in sick: I have the flu, the chills, and a hot water bottle with custody of me. |
+| C16 | 83 | I can't come in: my doctor said rest, my body said mutiny, and my bed won the vote. |
+
+Champion: C01 (112 characters). Runner-up: C16 (83 characters).
+Full bracket and adjudications: see REQ.md.

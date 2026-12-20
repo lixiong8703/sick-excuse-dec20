@@ -1,5 +1,52 @@
 # SHORT-REVIEW — sick-excuse-dec20
-R3 independent review (separate agent): REQ vs kit consistent (gate 1-160, brief five criteria in order, $2 top 10); deadline 2026-12-20T23:15Z is from the API snapshot, not printed in kit RULES.txt (noted, not a defect). Champion 95 chars, single line, sick-excuse premise with final-clause punch.
-R4: main.ts read-back self-check added (second write); GitHub repo creation was rate-limited 10:16-10:34 WIB, created 10:36 WIB after opening 10:15 WIB; About homepage+makefun topic set and verified via gh api.
-R5 adversarial: two runs sha256 23d6a9e5874a87b8affb7b843c7331e591aa72198dfedd23b8444d8145e46e08 identical, 96 bytes incl newline (<=160), deterministic constant, length guard 1..160.
-R6 final: hard 30/30, fit 27/30, polish 17/20, evidence 17/20 = 91. Competitiveness (expectation only): 10 paid places, blind judge, field size unknown at opening; better width than the 3-5 place bounties, still low single-digit %.
+
+Entry (112 characters):
+> I can't come in: I coughed once, searched my symptoms, and now I have to attend my own funeral planning meeting.
+
+## R3 independent review — 78/100, fixes required
+
+Findings:
+- Tournament did not cover the full 16-candidate pool; some candidates were
+  eliminated without a recorded head-to-head adjudication.
+- The champion line's sick-call premise was only implicit; a blind judge
+  could read it as a free-floating one-liner rather than an excuse for
+  calling in sick.
+
+## Fixes applied
+
+- Full-pool tournament re-run and documented in REQ.md: round of 16,
+  quarter-finals, semi-finals, final, plus challenge adjudications
+  (C04 vs C01, C08 vs C01, C14 vs C01, C11 vs C16, C08 vs C16). All 16
+  candidates adjudicated; C01 champion, C16 runner-up.
+- Champion rewritten with an explicit premise ("I can't come in: ..."),
+  keeping the cough → symptom-search escalation and the funeral planning
+  meeting end punch. Final length 112 characters (script-measured,
+  gate 1–160).
+- Repo rebuilt after the bounty opening (opened 2026-12-20T03:15Z, repo
+  created 2026-12-20T03:36:40Z) with kit files: main.ts, README with three
+  badges, MIT LICENSE, .makefun/owner.json.
+
+## R5 determinism check (measured)
+
+Two consecutive `node main.ts` runs in `repo/`:
+
+- Run 1 `/output/entry.txt` sha256:
+  `4d962ac8a5abf48946bd560e3e334c958003d1ffccea1d2b6849bb41d1030643`
+- Run 2 `/output/entry.txt` sha256:
+  `4d962ac8a5abf48946bd560e3e334c958003d1ffccea1d2b6849bb41d1030643`
+- Identical; file is 113 bytes (112-character line + newline), printed line
+  matches, read-back check inside main.ts passes.
+
+## R6 win-probability breakdown — 91/100
+
+- Hard gates: 30/30 (single line, 112/160 chars, deterministic, kit complete)
+- Requirement fit: 27/30 (explicit sick-call premise, one line, on-brief)
+- Polish: 17/20 (clean three-beat escalation, end punch; premise prefix
+  costs a few characters of surprise)
+- Evidence: 17/20 (full-pool bracket, script-measured lengths, two-run sha)
+
+Competitiveness expectation: low to moderate. This is a $2 / 10-place
+blind-judged one-liner bounty; humour is subjective and the field is
+unobservable, so a 91 readiness score does not translate into a high win
+probability — it means the entry is complete, compliant and as strong as
+the pool allows.
