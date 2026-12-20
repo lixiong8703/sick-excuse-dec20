@@ -1,6 +1,6 @@
 // One Line: The Funniest Excuse for Calling in Sick — at most 160 characters.
 // Champion of a 16-candidate tournament (see REQ.md / CANDIDATES.md).
-import { mkdirSync, writeFileSync } from "node:fs";
+import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 
 const line =
   "I coughed once, searched my symptoms, and now I have to attend my own funeral planning meeting.";
@@ -14,4 +14,6 @@ if (line.includes("\n")) {
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", line + "\n", "utf8");
+const back = readFileSync("/output/entry.txt", "utf8");
+if (back !== line + "\n") throw new Error("read-back mismatch");
 console.log(line);
